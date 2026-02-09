@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "eliciteer"
+version = "0.1.0"
+description = "Ask a Human — Create AI-powered interviews from the command line. Brief an AI, share a link, get structured answers."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [
+    { name = "Eliciteer", email = "hello@eliciteer.ai" }
+]
+keywords = ["ai", "interview", "cli", "human-in-the-loop", "survey", "research", "eliciteer"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "httpx>=0.27",
+    "click>=8.0",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "respx>=0.21",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+eliciteer = "eliciteer.cli:main"
+
+[project.urls]
+Homepage = "https://eliciteer.ai"
+Documentation = "https://eliciteer.ai/docs"
+Repository = "https://github.com/sebdi/eliciteer-cli"
+Issues = "https://github.com/sebdi/eliciteer-cli/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/eliciteer"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+src = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
