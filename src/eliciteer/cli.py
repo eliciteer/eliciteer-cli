@@ -111,8 +111,13 @@ def create(
     console.print(f"  Topic ID:  [cyan]{topic_id}[/cyan]")
     console.print(f"  Link:      [underline]{link}[/underline]")
     console.print()
-    console.print("  Share this link with the person you want to interview.")
+    console.print("  [bold]Share this link[/bold] with the person you want to interview:")
+    console.print("    \u2022 Send it via email, Slack, Teams, or any messenger")
+    console.print("    \u2022 The interviewee opens the link in their browser — no login needed")
+    console.print("    \u2022 You'll get the results once they're done")
+    console.print()
     console.print(f"  Run [bold]eliciteer status {topic_id[:8]}[/bold] to check progress.")
+    console.print(f"  Run [bold]eliciteer results {topic_id[:8]}[/bold] to get answers.")
     console.print()
 
 

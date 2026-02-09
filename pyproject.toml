@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "eliciteer"
+name = "eliciteer-cli"
 version = "0.1.0"
 description = "Ask a Human — Create AI-powered interviews from the command line. Brief an AI, share a link, get structured answers."
 readme = "README.md"
